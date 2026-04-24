@@ -1,0 +1,14 @@
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\bin\Debug\net8.0\beleptetorendszer.exe
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\bin\Debug\net8.0\beleptetorendszer.deps.json
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\bin\Debug\net8.0\beleptetorendszer.runtimeconfig.json
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\bin\Debug\net8.0\beleptetorendszer.dll
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\bin\Debug\net8.0\beleptetorendszer.pdb
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.AssemblyInfoInputs.cache
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.AssemblyInfo.cs
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.csproj.CoreCompileInputs.cache
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.dll
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\refint\beleptetorendszer.dll
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.pdb
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\beleptetorendszer.genruntimeconfig.cache
+C:\Users\bihari.balazs\source\repos\beleptetorendszer\beleptetorendszer\obj\Debug\net8.0\ref\beleptetorendszer.dll
